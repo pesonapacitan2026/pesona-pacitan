@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesona Pacitan</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0f8ff;
+            color: #333;
+            text-align: center;
+        }
+
+        header {
+            background-color: #0077b6;
+            color: white;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #023e8a;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        section {
+            padding: 40px 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 500px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px #ccc;
+        }
+
+        button {
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: #023e8a;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Pesona Pacitan</h1>
+        <p>Jelajahi Keindahan Alam Pacitan</p>
+    </header>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#wisata">Wisata</a>
+        <a href="#tentang">Tentang</a>
+    </nav>
+
+    <section id="beranda">
+        <h2>Selamat Datang</h2>
+        <p>Temukan keindahan pantai, goa, dan alam Pacitan.</p>
+        <button onclick="sapaPengunjung()">Klik Saya</button>
+    </section>
+
+    <section id="wisata">
+        <h2>Destinasi Wisata</h2>
+
+        <div class="card">
+            <h3>Pantai Klayar</h3>
+            <p>Pantai indah dengan pasir putih dan batu karang yang memukau.</p>
+        </div>
+
+        <div class="card">
+            <h3>Goa Gong</h3>
+            <p>Goa yang terkenal dengan keindahan stalaktit dan stalagmitnya.</p>
+        </div>
+
+        <div class="card">
+            <h3>Pantai Watu Karung</h3>
+            <p>Destinasi wisata pantai dengan pemandangan laut yang menawan.</p>
+        </div>
+    </section>
+
+    <section id="tentang">
+        <h2>Tentang Website</h2>
+        <p>Website multimedia wisata Pacitan dibuat sebagai media informasi dan promosi wisata.</p>
+        <p>Proyek Pemrograman Multimedia</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Pesona Pacitan</p>
+    </footer>
+
+    <script>
+        function sapaPengunjung() {
+            alert("Selamat datang di Website Pesona Pacitan!");
+        }
+    </script>
+
+</body>
+</html>

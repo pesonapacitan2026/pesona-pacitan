@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesona Pacitan | Wisata Alam Pacitan</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Arial, Helvetica, sans-serif; line-height: 1.6; color: #20312e; background: #f6faf8; }
+    header { background: #075e54; color: white; padding: 16px 7%; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .logo { font-size: 1.35rem; font-weight: 700; }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; }
+    nav a { color: white; text-decoration: none; font-weight: 600; }
+    nav a:hover { text-decoration: underline; }
+    .hero { min-height: 390px; padding: 80px 7%; display: grid; place-items: center; text-align: center; color: white;
+      background: linear-gradient( rgba(0,35,31,.58), rgba(0,35,31,.58)), url('images/pacitan-utama.jpg') center/cover no-repeat, #278b80; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 12px; }
+    .hero p { max-width: 680px; font-size: 1.1rem; margin: 0 auto 22px; }
+    .button { display: inline-block; background: #f5c451; color: #25342f; padding: 11px 20px; border-radius: 7px; text-decoration: none; font-weight: 700; }
+    main section { padding: 54px 7%; }
+    .section-title { text-align: center; color: #075e54; font-size: 2rem; margin-bottom: 10px; }
+    .section-intro { text-align: center; max-width: 720px; margin: 0 auto 28px; color: #52645f; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px; }
+    .card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+    .card img { width: 100%; height: 190px; object-fit: cover; display: block; background: #d8e8e2; }
+    .card-content { padding: 18px; }
+    .card h3 { color: #075e54; margin-bottom: 7px; }
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+    .gallery img { width: 100%; height: 180px; object-fit: cover; border-radius: 10px; background: #d8e8e2; }
+    .media-box { max-width: 800px; margin: auto; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.07); }
+    .video-placeholder { background: #e4efeb; padding: 35px 18px; text-align: center; border-radius: 8px; }
+    .about { background: #e8f3ef; }
+    footer { background: #06483f; color: white; text-align: center; padding: 22px 7%; }
+    @media (max-width: 600px) { header { justify-content: center; } nav { justify-content: center; gap: 12px; } main section { padding: 42px 5%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Pesona Pacitan</div>
+    <nav aria-label="Navigasi utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#wisata">Wisata</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#video">Video</a>
+      <a href="#tentang">Tentang</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="beranda">
+    <div>
+      <h1>Jelajahi Keindahan Pacitan</h1>
+      <p>Temukan pesona pantai, goa, dan keindahan alam Kabupaten Pacitan melalui website Pesona Pacitan.</p>
+      <a class="button" href="#wisata">Lihat Destinasi</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="wisata">
+      <h2 class="section-title">Destinasi Wisata</h2>
+      <p class="section-intro">Berikut beberapa tempat wisata yang dapat dikunjungi di Kabupaten Pacitan.</p>
+      <div class="cards">
+        <article class="card">
+          <!-- Simpan foto Pantai Klayar di folder images dengan nama klayar.jpg -->
+          <img src="images/klayar.jpg" alt="Pantai Klayar" onerror="this.alt='Foto Pantai Klayar belum ditambahkan';">
+          <div class="card-content">
+            <h3>Pantai Klayar</h3>
+            <p>Pantai yang terkenal dengan pasir putih, batu karang, dan pemandangan laut yang indah.</p>
+          </div>
+        </article>
+        <article class="card">
+          <!-- Simpan foto Watu Karung di folder images dengan nama watukarung.jpg -->
+          <img src="images/watukarung.jpg" alt="Pantai Watu Karung" onerror="this.alt='Foto Pantai Watu Karung belum ditambahkan';">
+          <div class="card-content">
+            <h3>Pantai Watu Karung</h3>
+            <p>Pantai dengan panorama alam yang menarik dan ombak yang dikenal oleh para peselancar.</p>
+          </div>
+        </article>
+        <article class="card">
+          <!-- Simpan foto Goa Gong di folder images dengan nama goagong.jpg -->
+          <img src="images/goagong.jpg" alt="Goa Gong" onerror="this.alt='Foto Goa Gong belum ditambahkan';">
+          <div class="card-content">
+            <h3>Goa Gong</h3>
+            <p>Goa dengan keindahan stalaktit dan stalagmit serta suasana alam bawah tanah yang unik.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="galeri">
+      <h2 class="section-title">Galeri Foto</h2>
+      <p class="section-intro">Kumpulan foto keindahan alam dan tempat wisata Pacitan.</p>
+      <div class="gallery">
+        <!-- Ganti file foto berikut dengan foto milik Anda di folder images -->
+        <img src="images/pantai-klayar-pacitan-2.jpg" alt="Galeri wisata Pacitan 1">
+        <img src="images/watukarung 1.jpg" alt="Galeri wisata Pacitan 2">
+        <img src="images/goagong 1.jpg" alt="Galeri wisata Pacitan 3">
+        <img src="images/gua-gong-pacitan.jpg" alt="Galeri wisata Pacitan 4">
+      </div>
+    </section>
+
+    <section id="video">
+      <h2 class="section-title">Video Wisata</h2>
+      <p class="section-intro">Tambahkan video pengenalan atau dokumentasi wisata Pacitan pada bagian ini.</p>
+      <div class="media-box">
+    <iframe
+    width="100%"
+    height="400"
+    src="https://www.youtube-nocookie.com/embed/PQDW1WaBfXo"
+    title="Video Wisata Pacitan"
+    allowfullscreen>
+</iframe>
+</div>
+    </section>
+
+    <section id="audio">
+      <h2 class="section-title">Audio</h2>
+      <p class="section-intro">Jika ingin menambahkan musik latar, simpan file audio di folder audio.</p>
+      <div class="media-box">
+        <p>Musik latar (opsional):</p>
+        <audio controls>
+          <source src="audio/musik.mp3" type="audio/mpeg">
+          Browser Anda tidak mendukung pemutar audio.
+        </audio>
+        <p><small>Jika belum memiliki file musik.mp3, bagian ini boleh dibiarkan dahulu.</small></p>
+      </div>
+    </section>
+
+    <section class="about" id="tentang">
+      <h2 class="section-title">Tentang Website</h2>
+      <p class="section-intro">Pesona Pacitan merupakan website multimedia sederhana yang dibuat sebagai media informasi dan promosi potensi wisata Kabupaten Pacitan. Website ini memadukan teks, foto, video, dan audio.</p>
+      <div class="media-box">
+        <p><strong>Pembuat:</strong> [Holi hardiansyah dan Setyo ngroho]</p>
+        <p><strong>Program:</strong> HTML, CSS, dan JavaScript</p>
+        <p><strong>Tujuan:</strong> Memperkenalkan destinasi wisata Pacitan kepada masyarakat dan pengunjung.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Pesona Pacitan | Website Multimedia Pariwisata</p>
+  </footer>
+</body>
+</html>
